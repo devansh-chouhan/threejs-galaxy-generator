@@ -10,11 +10,11 @@ const gui = new GUI({
 const scene = new THREE.Scene();
 
 const parameters = {};
-parameters.count = 100000;
+parameters.count = 700000;
 parameters.size = 0.01;
-parameters.radius = 5;
+parameters.radius = 6;
 parameters.branches = 3;
-parameters.spin = 1;
+parameters.spin = 2;
 parameters.randomness = 0.2;
 parameters.randomnessPower = 3;
 parameters.insideColor = "#ff6030";
